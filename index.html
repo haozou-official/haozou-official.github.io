@@ -117,6 +117,34 @@
       </div>
       <ul class="news reveal">
         <li><time>[2026-11]</time><span>I am applying to CS PhD programs for Fall 2027.</span></li>
+        <li><time>[2026-12]</time><span>
+          <details class="news-more">
+            <summary>
+              Presented our CEDAR team's Living Report demo at the
+              <a href="https://www.iarpa.gov/research-programs/bengal">IARPA BENGAL</a> PI meeting in Washington, D.C.
+              <span class="news-links">
+                <a href="https://cedar-bengal.github.io">website &amp; demo</a>
+                <a href="files/bengal_living_report_poster.pdf">poster 1</a>
+                <a href="files/bengal_asking_questions_poster.pdf">poster 2</a>
+                <span class="more-toggle" aria-hidden="true">details</span>
+              </span>
+            </summary>
+            <div class="news-detail">
+              <p><b>About BENGAL:</b> an IARPA program studying the threats and vulnerabilities of large language models, so that the Intelligence Community can use them safely.</p>
+              <p><b>Our demo:</b> an analyst-facing system for tracking a developing news story that detects and limits LLM hallucinations, so analysts can see what the AI changed, why, and how much to trust it. It brings together our team's work on:</p>
+              <ul>
+                <li><b>Selective report updates:</b> only the facts that have changed are rewritten, and each update links to the article behind it (including Arabic and Persian sources);</li>
+                <li><b>Hallucination auditing:</b> analysts can ask questions about the report, and an auditor checks each answer against the sources;</li>
+                <li><b>Response confidence:</b> a second signal based on how stable an answer is when the question is asked again;</li>
+                <li><b>Protected memory (MemGuard):</b> only answers that pass the audit are saved, and analysts can add saved items to the report as notes.</li>
+              </ul>
+              <div class="news-posters">
+                <a href="files/bengal_living_report_poster.pdf"><img src="images/news/bengal_living_report_poster.png" alt="Poster: The Living Report"></a>
+                <a href="files/bengal_asking_questions_poster.pdf"><img src="images/news/bengal_asking_questions_poster.png" alt="Poster: Asking Questions About the Report"></a>
+              </div>
+            </div>
+          </details>
+        </span></li>
         <li><time>[2026-10]</time><span>Started LiveSum, a Capital One–funded project on real-time summarization: speculative decoding with MTP and on-policy drafter training.</span></li>
         <li><time>[2026-08]</time><span><a href="https://arxiv.org/abs/2606.12807">Detect, Remask, Repair</a> accepted to EMNLP 2026 as an oral presentation.</span></li>
         <li><time>[2026-07]</time><span><a href="https://arxiv.org/abs/2607.21557">OpenForgeRL</a> released on arXiv.</span></li>
